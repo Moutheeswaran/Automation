@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="batchExecution.m3">
+        <methods>
+          <include name="confirm"/>
+          <include name="openbrowser"/>
+          <include name="profile"/>
+          <include name="logoutt"/>
+          <include name="loginn"/>
+          <include name="scroll"/>
+          <include name="chats"/>
+          <include name="back"/>
+          <include name="closebrowser"/>
+          <include name="click"/>
+          <include name="home"/>
+          <include name="login"/>
+        </methods>
+      </class> <!-- batchExecution.m3 -->
+      <class name="batchExecution.m2">
+        <methods>
+          <include name="openbrowser"/>
+          <include name="delmessage"/>
+          <include name="loginn"/>
+          <include name="logoutt"/>
+          <include name="chat"/>
+          <include name="react"/>
+          <include name="back"/>
+          <include name="remreact"/>
+          <include name="closebrowser"/>
+          <include name="list"/>
+          <include name="message"/>
+        </methods>
+      </class> <!-- batchExecution.m2 -->
+      <class name="batchExecution.m1">
+        <methods>
+          <include name="openbrowser"/>
+          <include name="loginn"/>
+          <include name="logoutt"/>
+          <include name="un"/>
+          <include name="closebrowser"/>
+          <include name="homep"/>
+          <include name="login"/>
+          <include name="pwd"/>
+        </methods>
+      </class> <!-- batchExecution.m1 -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
